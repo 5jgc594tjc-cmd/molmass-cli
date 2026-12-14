@@ -2,6 +2,8 @@
 
 A lightweight, **zero-dependency** Python CLI and library for calculating molar masses and elemental mass compositions from chemical formulas.
 
+For a complete step-by-step walkthrough and troubleshooting tips, see [TUTORIAL.md](TUTORIAL.md).
+
 ## Features
 - Supports nested parentheses and brackets: `Ca(OH)2`, `K3[Fe(CN)6]`
 - Supports hydrates and adducts: `CuSO4*5H2O` or `CuSO4·5H2O`
